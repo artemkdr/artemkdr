@@ -13,7 +13,7 @@ Feel free to contact me via [LinkedIn](https://www.linkedin.com/in/artem-kudryav
 - <img src="assets/instagram.svg" alt="Instagram" width="14" height="14">&nbsp;&nbsp;[Instagram: @artemkdr](https://www.instagram.com/artem.kdr/)
 - <img src="assets/spotify.svg" alt="Spotify" width="14" height="14">&nbsp;&nbsp;[My music on Spotify](https://open.spotify.com/artist/6kweygERI9XFdBz0BLrllG)
 <!--STATS_START-->
-### 📊 My GitHub stats for the 365 days as of 07.12.2026
+### 📊 My GitHub stats for the 365 days as of 08.12.2026
 - 🔭 **1987** commits
 - 🛠️ Worked on **25** projects
 - 🚀 Power Day: **Tuesdays**
@@ -24,7 +24,7 @@ Feel free to contact me via [LinkedIn](https://www.linkedin.com/in/artem-kudryav
 
 ### 📷 Random Photo of the Day
 <!--PHOTO_START-->
-![Random Photo](https://lh3.googleusercontent.com/pw/AP1GczO0um6EMra_EbH14Jp7q4NnS0mYb3zxx6pgLO_as-L0KT8xxmwIUS7l7yKM2EtJI1UcxYsSJygZ6RkhS8F7hUBuhNzVXZlnt7x76MhCyNN_yN-3BmNY=w500-h500?authuser=0)
+![Random Photo](https://lh3.googleusercontent.com/pw/AP1GczOmzR2mySjcIEO1i5y5C6mnaL16vc-xtwJA-oNvBb7lrYbzssq720Fsuyqry9QQbVOT1RFhkJI_BxAkU-ABw5kHosFCLeguySIH2r1HTQ-7y5BVWyZT=w500-h500?authuser=0)
 <!--PHOTO_END-->
 
 
