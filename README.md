@@ -24,7 +24,7 @@ Feel free to contact me via [LinkedIn](https://www.linkedin.com/in/artem-kudryav
 
 ### 📷 Random Photo of the Day
 <!--PHOTO_START-->
-![Random Photo](https://lh3.googleusercontent.com/pw/AP1GczN9O25OwbIrtwz6uYx2dL-KojVCB9aWMDcquQ6_HjLugPEnYkfGxfogu-AF36gB38r4oZ_ffhc1URaYkXvWzCUrjdUgslz27Z2TDi0u5GibOrvveq3Y=w500-h500?authuser=0)
+![Random Photo](https://lh3.googleusercontent.com/pw/AP1GczOq8Dm65Gnxi1x2aMkM0fZe0u5BK5MIBaFxktiO8BUvpDjF9jont-AXBlduCYeX41fVzMaHreHtlHew47H8_UqC0jsxowpuhfdku6BJ5q5klc-7jfwP=w500-h500?authuser=0)
 <!--PHOTO_END-->
 
 
