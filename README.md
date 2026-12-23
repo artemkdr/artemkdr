@@ -13,8 +13,8 @@ Feel free to contact me via [LinkedIn](https://www.linkedin.com/in/artem-kudryav
 - <img src="assets/instagram.svg" alt="Instagram" width="14" height="14">&nbsp;&nbsp;[Instagram: @artemkdr](https://www.instagram.com/artem.kdr/)
 - <img src="assets/spotify.svg" alt="Spotify" width="14" height="14">&nbsp;&nbsp;[My music on Spotify](https://open.spotify.com/artist/6kweygERI9XFdBz0BLrllG)
 <!--STATS_START-->
-### 📊 My GitHub stats for the 365 days as of 22.12.2026
-- 🔭 **1909** commits
+### 📊 My GitHub stats for the 365 days as of 23.12.2026
+- 🔭 **1907** commits
 - 🛠️ Worked on **25** projects
 - 🚀 Power Day: **Tuesdays**
 - 🧠 Top 10 Languages: ![](https://placehold.co/10x10/e34c26/e34c26.png) HTML, ![](https://placehold.co/10x10/7355dd/7355dd.png) C#, ![](https://placehold.co/10x10/f1e05a/f1e05a.png) JavaScript, ![](https://placehold.co/10x10/3178c6/3178c6.png) TypeScript, ![](https://placehold.co/10x10/663399/663399.png) CSS, ![](https://placehold.co/10x10/e38c00/e38c00.png) TSQL, ![](https://placehold.co/10x10/C1F12E/C1F12E.png) Batchfile, ![](https://placehold.co/10x10/dea584/dea584.png) Rust, ![](https://placehold.co/10x10/89e051/89e051.png) Shell, ![](https://placehold.co/10x10/012456/012456.png) PowerShell
@@ -24,7 +24,7 @@ Feel free to contact me via [LinkedIn](https://www.linkedin.com/in/artem-kudryav
 
 ### 📷 Random Photo of the Day
 <!--PHOTO_START-->
-![Random Photo](https://lh3.googleusercontent.com/pw/AP1GczOq8Dm65Gnxi1x2aMkM0fZe0u5BK5MIBaFxktiO8BUvpDjF9jont-AXBlduCYeX41fVzMaHreHtlHew47H8_UqC0jsxowpuhfdku6BJ5q5klc-7jfwP=w500-h500?authuser=0)
+![Random Photo](https://lh3.googleusercontent.com/pw/AP1GczOPeShN6p5RoKB4r9ZwULfvVvffGsnnXZka6t6URpaMBi4Uti4Fa8L73ByfG50Cy-lYctpE2Tsak0IE66ap6crJ0niBWgxixN4x9cj7rmjUWb8uDsDB=w500-h500?authuser=0)
 <!--PHOTO_END-->
 
 
